@@ -1,0 +1,1 @@
+An empty function because there is no game board to display the ping on.
