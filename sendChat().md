@@ -1,5 +1,7 @@
 ## sendChat(speakingAs, input[, callback[, options]] )
-Functions just like [sendChat()](https://wiki.roll20.net/API:Chat#sendChat.28speakingAs.2C_input_.5B.2Ccallback_.5B.2C_options.5D.5D_.29_.5BAsynchronous.5D)
+Functions just like [sendChat()](https://wiki.roll20.net/API:Chat#sendChat.28speakingAs.2C_input_.5B.2Ccallback_.5B.2C_options.5D.5D_.29_.5BAsynchronous.5D).
+
+For more information on the `msg` object, see [Chat Events](https://github.com/kyleady/Mock20/wiki/Chat-Events)
 
 Has the following additional `options`
 * `MOCK20selected` - If `msg.type` is `'api'` then the contents of `MOCK20selected` will be passed as `msg.selected`.
