@@ -16,4 +16,4 @@ Has the same methods as other Roll20 objects such as folder.get(), folder.set(),
 
 When editing the folder, both the `'change:folder'` and `'change:campaign:_journalfolder'` [events](https://github.com/kyleady/Mock20/wiki/on()) will be triggered.
 
-If you wish to edit the inventory of a folder, use FolderStructure.js.
+If you wish to edit the inventory of a folder, use [FolderStructure.js](https://github.com/kyleady/Mock20/wiki/FolderStructure.js).
