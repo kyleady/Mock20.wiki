@@ -1,0 +1,1 @@
+An empty function as there is no game board to display the FX on.
