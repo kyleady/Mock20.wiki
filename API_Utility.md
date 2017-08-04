@@ -1,0 +1,15 @@
+The following functions mock those listed in [API:Utility](https://wiki.roll20.net/API:Utility_Functions).
+
+* [Underscore.js](https://github.com/kyleady/Mock20/wiki/Underscore.js)
+* [Log()](https://github.com/kyleady/Mock20/wiki/Log())
+* [toFront()](https://github.com/kyleady/Mock20/wiki/toFront())
+* [toBack()](https://github.com/kyleady/Mock20/wiki/toBack())
+* [randomInteger()](https://github.com/kyleady/Mock20/wiki/randomInteger())
+* [playerIsGM()](https://github.com/kyleady/Mock20/wiki/playerIsGM())
+* [setDefaultTokenForCharacter()](https://github.com/kyleady/Mock20/wiki/setDefaultTokenForCharacter())
+* [spawnFx()](https://github.com/kyleady/Mock20/wiki/spawnFx())
+* [spawnFxBetweenPoints()](https://github.com/kyleady/Mock20/wiki/spawnFxBetweenPoints())
+* [spawnFxWithDefinition()](https://github.com/kyleady/Mock20/wiki/spawnFxWithDefinition())
+* [playJukeboxPlaylist()](https://github.com/kyleady/Mock20/wiki/playJukeboxPlaylist())
+* [stopJukeboxPlaylist()](https://github.com/kyleady/Mock20/wiki/stopJukeboxPlaylist())
+* [sendPing()](https://github.com/kyleady/Mock20/wiki/sendPing())
