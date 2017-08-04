@@ -1,0 +1,1 @@
+An empty function because this function is currently disabled on the Roll20 API.
