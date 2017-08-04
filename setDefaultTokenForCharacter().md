@@ -1,0 +1,1 @@
+Functions just like [setDefaultTokenForCharacter()](https://wiki.roll20.net/API:Utility_Functions#Character).
