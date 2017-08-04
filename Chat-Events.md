@@ -1,4 +1,4 @@
-Functions like [Chat Event](https://wiki.roll20.net/API:Chat#Chat_Events).
+Functions like [Chat Events](https://wiki.roll20.net/API:Chat#Chat_Events).
 
 **WARNING**: Currently inlines are parsed just enough to replace them in `msg.content` but `msg.inline` will just be an array of strings yet to be parsed.
 
