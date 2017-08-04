@@ -1,0 +1,11 @@
+The following functions, objects, and methods mock those listed in [API:Objects](https://wiki.roll20.net/API:Objects)
+
+* [createObj()](https://github.com/kyleady/Mock20/wiki/createObj())
+* [object.remove()](https://github.com/kyleady/Mock20/wiki/object.remove())
+* [Campaign()](https://github.com/kyleady/Mock20/wiki/Campaign())
+* [state](https://github.com/kyleady/Mock20/wiki/state)
+* [getObj()](https://github.com/kyleady/Mock20/wiki/getObj())
+* [findObjs()](https://github.com/kyleady/Mock20/wiki/findObjs())
+* [filterObjs()](https://github.com/kyleady/Mock20/wiki/filterObjs())
+* [getAllObjs()](https://github.com/kyleady/Mock20/wiki/getAllObjs())
+* [getAttrByName()](https://github.com/kyleady/Mock20/wiki/getAttrByName())
