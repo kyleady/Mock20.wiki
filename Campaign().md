@@ -1,0 +1,1 @@
+Functions just like [Campaign()](https://wiki.roll20.net/API:Objects#Campaign.28.29_.28function.29).
