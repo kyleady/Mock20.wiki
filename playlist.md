@@ -17,4 +17,4 @@ Has the same methods as other Roll20 objects such as playlist.get(), playlist.se
 
 When editing the playlist, both the `'change:playlist'` and `'change:campaign:_jukeboxfolder'` [events](https://github.com/kyleady/Mock20/wiki/on()) will be triggered.
 
-If you wish to edit the inventory of a playlist, use FolderStructure.js.
+If you wish to edit the inventory of a playlist, use [FolderStructure.js](https://github.com/kyleady/Mock20/wiki/FolderStructure.js).
