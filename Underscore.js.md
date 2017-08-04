@@ -1,0 +1,1 @@
+Underscore.js is a dependency of Mock20 and `_` is a global variable.
