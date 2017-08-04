@@ -1,12 +1,11 @@
 Functions just like [getAttrByName()](https://wiki.roll20.net/API:Objects#getAttrByName.28character_id.2C_attribute_name.2C_value_type.29).
 
-To simulate "using the default value from the character sheet if the attribute is not present", Mock20 will default to the character sheet from `MOCK20getCharacterSheet()`.
+To simulate "using the default value from the character sheet if the attribute is not present", Mock20 will default to attributes with the id `'default_character_sheet'` if the attribute could not be found on a character.
 
 For example
 ```
-var characterSheet = MOCK20getCharacterSheet();
 var attribute = createObj('attribute', {
-  _characterid: characterSheet.id
+  _characterid: 'default_character_sheet',
   name: 'Strength',
   current: '10',
   max: '10'
