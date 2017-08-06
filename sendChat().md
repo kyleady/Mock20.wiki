@@ -18,25 +18,3 @@ sendChat(player.get('speakingas'), '!attack', null, {
   MOCK20selected: [{_type: 'graphic', _id: graphic.id}]
 });
 ```
-
-For ease of use, the method `MOCK20chat()` was added to the Roll20 player object.
-
-## player.MOCK20chat(input[, options])
-
-Both `input` and `options` function exactly the same as they do for `sendChat()`.
-
-`speakingAs` is set to `player.get('speakingas')`.
-
-`callback` is set to `null`.
-
-`options.playerid` is set to `player.id`.
-
-Example usage
-```
-var page = createObj('page', {name: 'test page'}, {MOCK20override: true});
-var player = createObj('player', {_displayname: 'test user', speakingas: 'Sir Knightly'}, {MOCK20override: true});
-var graphic = createObj('graphic', {name: 'Common Thief', _pageid: page.id});
-
-player.MOCK20chat('!attack', {MOCK20selected: [{_type: 'graphic', _id: graphic.id}]});
-```
-
