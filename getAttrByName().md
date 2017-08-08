@@ -10,8 +10,8 @@ var attribute = createObj('attribute', {
   current: '10',
   max: '10'
 });
-var character = createObj('character');
-var character2 = createObj('character');
+var character = createObj('character', {name: 'Character1'});
+var character2 = createObj('character', {name: 'Character2'});
 var attribute2 = createObj('attribute', {
   _characterid: character2.id
   name: 'Strength',
